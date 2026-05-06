@@ -1,0 +1,30 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding:  10px 30px;
+    background:#fafafa;
+}
+
+.box {
+    width: 200px;
+    height: 100px;
+    background: lightblue;
+    border: 2px dashed red;
+    padding: 10px 30px;
+    margin: 30px 10px;
+    text-align: center;
+    line-height: 100px;/*center text vertically*/
+    color: darkblue;
+    font-weight: bold;
+}
+.box-small{
+    width: 120px;
+    height: 70px;
+    background: lightblue;
+    border: 2px dashed red;
+    padding: 10px 30px;
+    margin: 25px 10px;
+    text-align: center;
+    line-height: 100px;/*center text vertically*/
+    color: darkblue;
+    font-weight: bold;
+}

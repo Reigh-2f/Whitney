@@ -1,0 +1,24 @@
+/*Element selector*/
+p
+{
+font-size: 16px;
+line-height: 1.5;
+}
+/*ID selector*/
+ #main-title 
+ {
+    color: darkcyan;
+    text-align: center;
+}
+/*Class selector*/
+.intro{
+    font-weight: bold;
+    color: #006400;
+    background-color: #eaffea;
+    padding: 8px;
+    border-radius: 4px;
+}
+.warning{
+    color:red ;
+    background-color: yellow;
+}
