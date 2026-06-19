@@ -1,0 +1,22 @@
+body{
+    background:darkolivegreen;
+    color:green;
+}
+
+h1{
+    background: goldenrod;
+    color: aqua;
+    padding: 20px;
+    text-align: center;
+    text-decoration: dashed blue;
+}
+
+button{
+    background: black;
+    color: rgb(180, 69, 69);
+}
+
+button:hover{
+    background: none;
+    color: aquamarine;
+}

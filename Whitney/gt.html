@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title> Greeting App</title>
+        <link rel="stylesheet" href="gt.css">
+    
+    </head>
+
+    <header>
+        <h1>Greeting App</h1>
+
+        <p>Welcome</p>
+
+    </header>
+
+    <body>
+
+        <input type="text"  id="nameInput" placeholder="Enter name">
+
+        <button id="greetBtn">Greet Me</button>
+
+
+        <p id="message"></p>
+
+
+        <script>
+            const input =document.getElementById("nameInput");
+
+            const message =document.getElementById("message");
+
+            input.value = localStorage.getItem("savedName") ||"";
+
+            document.getElementById("greetBtn").addEventListener("click",()=>{
+
+                const name = input.value.trim();
+
+                if(!name){
+                    message.textContent = "Please enter name.";
+                    return;
+                }
+                
+                localStorage.setItem("savedName",name);
+
+                message.textContent = "Hello", +"!";
+            });
+        </script>
+    </body>
+</html>

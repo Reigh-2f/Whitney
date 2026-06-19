@@ -1,0 +1,21 @@
+body{
+    background: aquamarine;
+    color: green;
+    font-family: 'Times New Roman', Times, serif;
+}
+h1{
+    padding: 30px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: dashed blue;
+    background: purple;
+    color: aliceblue;
+}
+button{
+    background: white;
+    color: goldenrod;
+}
+button:hover{
+    background: lightblue;
+    color:aqua;
+}

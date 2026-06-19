@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Concenation</title>
+        <link rel="stylesheet" href="y2.css">
+    </head>
+    <body>
+        <button onclick="showMessage()">Click me</button> 
+     <div id="display" class="message"></div>
+
+        <script>
+            function showMessage(){
+            let firstName ="Neraya";
+            let lastName = "Wanjiku";
+            let message ="Hello,"+firstName +lastName;
+            document.getElementById("display").innerText = message;
+        }
+        </script>
+    
+    </body>
+</html>

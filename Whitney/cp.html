@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Template 2</title>
+        <link rel="stylesheet" href="cp.css">
+    </head>
+
+    <body>
+        <button onclick="showMessage()">Click Here</button>
+        <div id="details" class="message" class="amount"></div>
+
+            <script>
+                function showMessage(){
+                    let amount = Number("100")+20;
+                    let message = amount;
+                    document.getElementById("details").textContent = message;
+                
+                }
+            </script> 
+    </body>
+</html>

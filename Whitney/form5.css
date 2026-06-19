@@ -1,0 +1,23 @@
+body{
+    background: darkolivegreen;
+    color: green;
+    text-align: center;
+    border: dashed black;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1{
+    background: rgb(18, 10, 10);
+    padding: 20px;
+    font-weight: bold;
+    color: blueviolet;
+}
+
+button{
+    background: violet;
+    color: aqua;
+}
+button:hover{
+    background: goldenrod;
+    color: blue;
+}

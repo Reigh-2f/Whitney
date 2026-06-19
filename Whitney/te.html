@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Comparisons 2</title>
+        <link rel="stylesheet" href="te.css">
+    </head>
+    <body>
+        
+        <button onclick="showMessage()">Click Here</button>
+        <div id="display" class="message" class="age"></div>
+
+
+        <script>
+            function showMessage(){
+                let age = 18;
+                let message = age +"You are an adult";
+
+                if (age>=18){
+                    document.getElementById ("display").textContent = message;
+                }
+            }
+        </script>
+    </body>
+</html>

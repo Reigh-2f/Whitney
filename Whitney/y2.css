@@ -1,0 +1,18 @@
+body{
+    background: darkolivegreen;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-decoration: underline;
+}
+button{
+    background: aquamarine;
+    color: blue;
+}
+button:hover{
+    background: violet;
+    color: black;
+}
+.message{
+    color: blueviolet;
+}

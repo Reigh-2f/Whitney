@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> My Profile </title>
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background: #f9f9f9;
+                text-align: center;
+            }
+            .card{
+                max-width: 400px;
+                margin: 40px auto;
+                padding: 20px;
+                background: white;
+                border-radius: 10px;
+            }
+            button{
+                padding: 10px 16px;
+                cursor: pointer;
+            }
+        
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <h1>My Name</h1>
+            <p>Future web developer.</p>
+            <button id="helloBtn">Say Hello</button>
+            <p id="result"></p>
+        </div>
+
+        <script>
+            document.getElementById("helloBtn").addEventListener("click",
+                ()=>
+                {document.getElementById("result").textContent="Hello from Javascript!";}
+            );
+            </script>
+    </body>
+</html>

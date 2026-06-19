@@ -2,16 +2,18 @@ body{
     font-family: Arial, Helvetica, sans-serif;
     padding: 20px;
 }
-.container{
-    display: flex;
-    gap: 10px;
+.grid{
+    display: grid ;
+    gap: 12px;
     justify-content: space-between;
     align-items: center;
+    grid-template-columns:1fr 1fr 1fr;
 }
 .item{
-    flex: 1;background: lightblue;
+    flex: 1;
+    background: lightblue;
     border: 2px solid darkblue ;
     padding: 20px;
     text-align: center;
-    font-weight: bold;
+    font-weight: 700px;
 }

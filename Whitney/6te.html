@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title> Scores 2</title>
+        <link rel="stylesheet" href="6te.css">
+    </head>
+
+    <body>
+
+        <input type="number" id="no3" placeholder="Fill in">
+        
+        <button onclick="showMessage()">Click me</button>
+
+        <p id="result"></p>
+
+        <script>
+            function showMessage(){
+
+                const score = Number(document.getElementById("no3").value);
+
+
+        if(score>=80){
+            document.getElementById("result").textContent ="A";
+        }
+        else if (score>=60){
+            document.getElementById("result").textContent ="B";
+        }
+        else{
+            document.getElementById("result").textContent ="Needs Improvement";
+        }
+};
+            
+        </script>
+    </body>
+</html>

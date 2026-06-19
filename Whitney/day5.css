@@ -6,25 +6,31 @@ h1,h2,h3{
 body p{
     font-size: 16px;
 }
+
 /* Adjacent sibling*/
 h1+p{
     font-weight: bold;
     color: #b71c1c;
 }
+
 /*Pseudo-classes */
 button {
     padding: 10px 20px;
     background: lightgreen;
     border: none;
     cursor: pointer;
+    transition: 0.3s;
 }
+
 button:hover{
     background:  green;
     color: white;
 }
+
 button:active {
     transform: scale(0.95)
 }
+
 input:focus{
     outline: 2px solid darkblue;
     padding: 6px;

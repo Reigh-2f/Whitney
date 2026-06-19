@@ -1,0 +1,21 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: antiquewhite;
+}
+h1{
+    background-color: black;
+    color:rgb(47, 141, 139);
+    text-align: center;
+    padding: 10px 20px;
+}
+form{
+    text-align: center;
+}
+button{
+    background:lightblue;
+    color: aqua;
+}
+button:hover{
+    background: purple;
+    color: black;
+}

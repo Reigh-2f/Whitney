@@ -1,0 +1,60 @@
+body{
+    background: rgb(84, 81, 81);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    text-align: center;
+}
+#head{
+    padding: 70px;
+    text-align: center;
+}
+
+#card1{
+    background: violet;
+    color: goldenrod;
+    border:dotted darkorchid;
+}
+
+#navbar{
+    background: blueviolet;
+    color: black;
+    font-size: 20px;
+}
+h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 90px;
+    color: black;
+}
+
+#menu{
+    font-weight: 50px;
+    color:blue;
+    background-image:url(https://images.unsplash.com/photo-1752432138935-05f94e6be8f8?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDR8dnlaY0lzeUh2WjB8fGVufDB8fHx8fA%3D%3D);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 200px;
+    margin: auto;
+    border-radius: 80px 90px;
+}
+
+#card8{
+    color: black;
+}
+#about{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin: 30px 10px;
+    border-radius:10px ;
+    padding: 20px 30px;
+    background-image:url(https://images.unsplash.com/photo-1752432138935-05f94e6be8f8?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDR8dnlaY0lzeUh2WjB8fGVufDB8fHx8fA%3D%3D);
+}
+#reservation{
+    background-image:url(https://images.unsplash.com/photo-1752432138935-05f94e6be8f8?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDR8dnlaY0lzeUh2WjB8fGVufDB8fHx8fA%3D%3D);
+    padding: 200px;
+    margin: auto;
+    border-radius: 90px 80px;
+    text-align: center;
+}
+#footer{
+
+}
+

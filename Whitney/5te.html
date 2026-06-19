@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Comparisons 3</title>
+    </head>
+    <body>
+        <input type="number" id="no1" placeholder="Fill in">
+
+        <button onclick="showMessage()">Click Me</button>
+
+        <p id="results"></p>
+
+
+        <script>
+            function showMessage(){
+
+        const temperature = Number(document.getElementById("no1").value);
+
+
+        if(temperature>20){
+            document.getElementById("results").textContent ="Warm";
+        }else{
+            document.getElementById("results").textContent ="Cold";
+        }
+};
+    
+
+
+            
+        </script>
+    </body>
+</html>

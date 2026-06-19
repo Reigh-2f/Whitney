@@ -1,0 +1,25 @@
+body{
+    background: darkolivegreen;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+#result{
+    color: blue;
+}
+
+#no3{
+    color: rgb(68, 19, 19);
+}
+
+button{
+    background: violet;
+    color: black;
+}
+
+button:hover{
+    background: rgb(181, 144, 49);
+    color: brown;
+}
+

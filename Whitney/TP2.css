@@ -1,0 +1,20 @@
+body{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    background: darkolivegreen;
+    font-weight: bold;
+}
+button{
+    background: violet;
+    color: black;
+}
+button:hover{
+    background: aquamarine;
+    color: blue;
+}
+h1{
+    color: black;
+}
+p{
+    color: palevioletred;
+}

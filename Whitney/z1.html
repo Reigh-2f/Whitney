@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Template literal</title>
+        <link rel="stylesheet" href="z1.css">
+    </head>
+    <body>
+        <button onclick="showMessage()">Click me</button>
+        <div id="details" class="message" class ="amount"></div>
+
+        <script>
+            function showMessage(){
+                let city ="Nakuru";
+                let age ="25";
+                let amount = Number(100)+20;
+                let message ="I live in " +city+ "and I am "+age+"years old";
+                document.getElementById("details").innerHTML = message ;
+
+                
+            }
+
+        </script>
+    </body>
+
+</html>
